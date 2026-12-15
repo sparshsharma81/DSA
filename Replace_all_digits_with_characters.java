@@ -9,6 +9,7 @@ public class Replace_all_digits_with_characters{
       
         return (char)ab;
     }
+    
     public String replaceDigits(String s) {
         StringBuilder st= new StringBuilder();
         for(int i=0;i<s.length();i++){
